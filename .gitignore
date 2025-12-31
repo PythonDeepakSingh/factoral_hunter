@@ -1,0 +1,22 @@
+# Python System Files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment (Sabse Zaroori)
+venv/
+env/
+.env
+
+# Database (Local DB server par nahi jana chahiye)
+db.sqlite3
+
+# OS System Files (Mac/Windows ka kachra)
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# IDE Settings (VS Code ke apne settings)
+.vscode/
